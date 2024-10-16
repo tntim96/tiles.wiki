@@ -19,6 +19,6 @@ The version numbers have been incremented.
 
 # Project Source, Build And Status
 Main points
-1. The projects were branched from the latest code, not from the previous release.
+1. The project branch is `jakarta-upgrade` which was from the latest code, not from the previous release.
 1. Dependencies have been upgraded for Jakarta EE. To enable this upgrade, portlet modules have been commented out and are now defunct.
 1. All tests are passing in GitHub actions. The CI build is defined for each project in `.github/workflows/ci.yml`
